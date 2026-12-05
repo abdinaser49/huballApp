@@ -1,0 +1,6 @@
+{
+  "name": "HUBAAL SALES",
+  "description": "Production-ready business accounting, inventory, purchases, sales, and financial reporting application.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

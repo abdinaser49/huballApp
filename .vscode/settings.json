@@ -1,0 +1,15 @@
+{
+  "dart.analysisExcludedFolders": [
+    "node_modules",
+    "dev-dist",
+    "public",
+    "data",
+    "src"
+  ],
+  "files.associations": {
+    "*.lock": "plaintext",
+    "*.yaml": "yaml",
+    "*.js": "javascript",
+    "*.ts": "typescript"
+  }
+}
